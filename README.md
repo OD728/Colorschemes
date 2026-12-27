@@ -1,6 +1,6 @@
 # Colorschemes
 
-**Color reference:** actively maintained colorschemes (Dracula, Gruvbox, Catppuccin, Rosé Pine, Kanagawa, OneDark, Tokyo Night) plus Nord (finished) with copyable hex codes.
+**Color reference:** actively maintained colorschemes (Dracula, Gruvbox, Catppuccin, Rosé Pine, Kanagawa, OneDark, Tokyo Night, Aura) plus Nord (finished) with copyable hex codes.
 
 Open the page: https://od728.github.io/Colorschemes/
 
