@@ -671,5 +671,31 @@
    "nord14": "#a3be8c",
    "nord15": "#b48ead"
   }
+ },
+ "aura": {
+  "Dark": {
+   "black": "#15141b",
+   "white": "#edecee",
+   "gray": "#6d6d6d",
+   "purple": "#a277ff",
+   "green": "#61ffca",
+   "orange": "#ffca85",
+   "pink": "#f694ff",
+   "blue": "#82e2ff",
+   "red": "#ff6767",
+   "selection": "#29263c"
+  },
+  "Dark Soft": {
+   "black": "#15141b",
+   "white": "#bdbdbd",
+   "gray": "#6d6d6d",
+   "purple": "#8464c6",
+   "green": "#54c59f",
+   "orange": "#c7a06f",
+   "pink": "#c17ac8",
+   "blue": "#6cb2c7",
+   "red": "#c55858",
+   "selection": "#29263c"
+  }
  }
 }
