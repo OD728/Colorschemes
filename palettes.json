@@ -697,5 +697,22 @@
    "red": "#c55858",
    "selection": "#29263c"
   }
+ },
+ "glow": {
+  "Dark": {
+   "background": "#080c15",
+   "surface": "#141a2b",
+   "selection": "#262a4a",
+   "comment": "#9a9bc0",
+   "foreground": "#e6e4ff",
+   "violet": "#a893e6",
+   "periwinkle": "#9ba6e8",
+   "sky": "#92c2ec",
+   "ice": "#c9e3fb",
+   "lilac": "#d3bcf2",
+   "rose": "#f0a6c4",
+   "mint": "#9fdcc8",
+   "sand": "#ecd9a8"
+  }
  }
 }
